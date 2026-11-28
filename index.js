@@ -27,8 +27,13 @@ const PROVIDER_NAME = 'dsh-pstack'
 /** Standard precedence rank for packaged skill providers. */
 const BUNDLED_SKILL_RANK = 600
 
-/** Every pstack skill is both model-invocable and user-invocable. */
-const INVOCATION = { modelInvocable: true, userInvocable: true }
+/** Fall back to the manifest's flags when a field is missing. */
+function invocationOf(entry) {
+  return {
+    modelInvocable: entry.modelInvocable !== false,
+    userInvocable: entry.userInvocable !== false,
+  }
+}
 
 /** Drop the YAML frontmatter; the registry owns name and description. */
 function stripFrontmatter(raw) {
@@ -52,7 +57,7 @@ export function apply(ctx) {
   const toCandidate = entry => ({
     name: entry.name,
     description: entry.description,
-    invocation: INVOCATION,
+    invocation: invocationOf(entry),
     provider: PROVIDER_NAME,
     source: 'bundled',
     path: join(HERE, entry.path),
@@ -73,7 +78,7 @@ export function apply(ctx) {
       return {
         name: candidate.name,
         description: candidate.description,
-        invocation: INVOCATION,
+        invocation: invocationOf(entry),
         provider: PROVIDER_NAME,
         source: 'bundled',
         path: join(HERE, entry.path),

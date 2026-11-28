@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- Show only the three entry points in the slash menu: `/poteto-mode`, `/poteto-help`, `/setup-pstack`. The other 56 skills stay model-invocable and load on demand, so `/swarm`, `/arena`, `/interrogate` and the 24 principles no longer crowd the `/` list.
+- Read invocation from each skill's frontmatter at release time. `manifest.json` now carries `modelInvocable` and `userInvocable` per skill, and the provider no longer hardcodes both.
+
 ## 0.1.0
 
 - Port pstack 0.15.48 to DeepSeek Harness: 59 skills, 22 playbooks, 24 principles, and the two subagent wrappers.

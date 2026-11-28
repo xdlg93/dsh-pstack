@@ -17,6 +17,8 @@
 - **`/tdd`**, **`/benchmark-checklist`**, **`/show-me-your-work`**, **`/ketchup`**, **`/recall`** for verification and context.
 - **`/automate-me`**, **`/reflect`**, **`/correct`**, **`/create-verification-skill`** so the method itself keeps improving.
 
+Only `/poteto-mode`, `/poteto-help` and `/setup-pstack` appear in the `/` menu. The other 56 skills load on demand, so the list stays short while the model can still reach every one of them.
+
 ## Install
 
 Add this repository's market index (`https://xdlg93.github.io/dsh-pstack/index.json`) under **Plugins → Discover → Add index source**, then install **pstack for DSH** from the card.

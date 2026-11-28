@@ -1,6 +1,6 @@
 {
   "name": "dsh-pstack",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": false,
   "description": "pstack ported to DeepSeek Harness: 59 rigorous engineering skills, 22 playbooks, and 24 principles for agents that write less but better code",
   "license": "MIT",
