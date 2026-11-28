@@ -38,7 +38,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/xdlg93/dsh-pstack",
-            "commit": "PENDING"
+            "commit": "935902ca4274b4fbf03de87afaba3770b2ec26f1"
           },
           "engines": {
             "dsh": "^0.2.2-rc.5 || ^0.2.3-alpha.2"
