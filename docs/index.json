@@ -57,6 +57,46 @@
           }
         }
       ]
+    },
+    {
+      "name": "dsh-pstack-mode",
+      "title": {
+        "en": "pstack mode",
+        "zh": "pstack 模式"
+      },
+      "description": {
+        "en": "A pstack agent preset: start a session already in /poteto-mode's working style, with the standard tool set and pstack's routing rules in the persona.",
+        "zh": "pstack 的 agent preset：新会话直接以 /poteto-mode 的工作方式开始，带标准工具集和 pstack 的路由规则。"
+      },
+      "icon": "icons/pstack-mode.svg",
+      "author": "xdlg93",
+      "homepage": "https://github.com/xdlg93/dsh-pstack-mode#readme",
+      "repository": {
+        "url": "https://github.com/xdlg93/dsh-pstack-mode"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "pstack",
+          "poteto-mode",
+          "agent-preset"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1795870752,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/xdlg93/dsh-pstack-mode",
+            "commit": "a576e7ede772031bef326e8d65e23e0c9a522f93"
+          },
+          "engines": {
+            "dsh": "^0.2.2-rc.5 || ^0.2.3-alpha.2"
+          }
+        }
+      ]
     }
   ]
 }
