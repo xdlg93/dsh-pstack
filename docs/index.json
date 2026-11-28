@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "title": {
+    "en": "pstack for DSH",
+    "zh": "pstack（DSH 移植）"
+  },
+  "plugins": [
+    {
+      "name": "dsh-pstack",
+      "title": {
+        "en": "pstack for DSH",
+        "zh": "pstack（DSH 移植）"
+      },
+      "description": {
+        "en": "Lauren Tan's pstack ported to DeepSeek Harness: 59 rigorous engineering skills, 22 playbooks, and 24 principles, with /poteto-mode routing, /swarm fan-out, /arena bakeoffs, and /interrogate adversarial review.",
+        "zh": "把 Lauren Tan 的 pstack 移植到 DeepSeek Harness：59 个技能、22 个 playbook、24 条原则，含 /poteto-mode 路由、/swarm 分片并行、/arena 多方案 PK、/interrogate 对抗评审。"
+      },
+      "icon": "icons/pstack.svg",
+      "author": "xdlg93",
+      "homepage": "https://github.com/xdlg93/dsh-pstack#readme",
+      "repository": {
+        "url": "https://github.com/xdlg93/dsh-pstack"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "dsh-plugin",
+          "pstack",
+          "poteto-mode",
+          "skills",
+          "agent-workflow"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1795863905,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/xdlg93/dsh-pstack",
+            "commit": "PENDING"
+          },
+          "engines": {
+            "dsh": "^0.2.2-rc.5 || ^0.2.3-alpha.2"
+          }
+        }
+      ]
+    }
+  ]
+}

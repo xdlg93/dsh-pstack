@@ -1,0 +1,53 @@
+{
+  "name": "dsh-pstack",
+  "version": "0.1.0",
+  "private": false,
+  "description": "pstack ported to DeepSeek Harness: 59 rigorous engineering skills, 22 playbooks, and 24 principles for agents that write less but better code",
+  "license": "MIT",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "manifest.json",
+    "cordis.patch.yml",
+    "skills",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "dsh": "^0.2.2-rc.5 || ^0.2.3-alpha.2"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "pstack",
+    "poteto-mode",
+    "skills",
+    "agent-workflow"
+  ],
+  "author": "xdlg93",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xdlg93/dsh-pstack.git"
+  },
+  "homepage": "https://github.com/xdlg93/dsh-pstack#readme",
+  "bugs": {
+    "url": "https://github.com/xdlg93/dsh-pstack/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

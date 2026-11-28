@@ -1,0 +1,7 @@
+# pstack for DeepSeek Harness.
+# Registers every bundled pstack skill as one skill provider, so /poteto-mode,
+# /swarm, /arena, /interrogate and the 24 principles reach the model catalog
+# without copying files into a project skill root.
+- insert:
+    - id: dsh-pstack
+      name: dsh-pstack
