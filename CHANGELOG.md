@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Accept DSH 0.3.0-rc.1: widen `engines.dsh` so the bundle loads on the 0.3 line, and fix the `no-comments` skill path that still pointed at the pre-reinstall home directory.
+
 ## 0.1.1
 
 - Show only the three entry points in the slash menu: `/poteto-mode`, `/poteto-help`, `/setup-pstack`. The other 56 skills stay model-invocable and load on demand, so `/swarm`, `/arena`, `/interrogate` and the 24 principles no longer crowd the `/` list.
