@@ -33,6 +33,18 @@
       },
       "versions": [
         {
+          "version": "0.1.2",
+          "publishTimestamp": 1797314844,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/xdlg93/dsh-pstack",
+            "commit": "0b0336a129e4d8d5d73ffcaa20b84e7135f2eca2"
+          },
+          "engines": {
+            "dsh": "^0.2.2-rc.5 || ^0.2.3-alpha.2 || ^0.3.0-rc.1"
+          }
+        },
+        {
           "version": "0.1.1",
           "publishTimestamp": 1795867599,
           "source": {
@@ -84,6 +96,18 @@
         ]
       },
       "versions": [
+        {
+          "version": "0.2.4",
+          "publishTimestamp": 1797314844,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/xdlg93/dsh-pstack-mode",
+            "commit": "cfbe3d6bd9e2a74d35e303c215d2e8fb78e488b2"
+          },
+          "engines": {
+            "dsh": "^0.2.2-rc.5 || ^0.2.3-alpha.2 || ^0.3.0-rc.1"
+          }
+        },
         {
           "version": "0.2.3",
           "publishTimestamp": 1796029191,
