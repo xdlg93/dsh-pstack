@@ -97,6 +97,18 @@
       },
       "versions": [
         {
+          "version": "0.2.6",
+          "publishTimestamp": 1797764094,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/xdlg93/dsh-pstack-mode",
+            "commit": "886320e589114383013268a62367412688541234"
+          },
+          "engines": {
+            "dsh": "^0.2.2-rc.5 || ^0.2.3-alpha.2 || ^0.3.0-rc.1"
+          }
+        },
+        {
           "version": "0.2.5",
           "publishTimestamp": 1797763389,
           "source": {
