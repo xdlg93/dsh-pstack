@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3
+
+- Unify `engines.dsh` with the mode bundle: one range, `>=0.2.2-rc.5 <0.5.0`, instead of a caret list that has to grow with every DSH line. Verified with semver 7.8.5 under `includePrerelease: true`, the mode DSH's own compatibility check uses: 0.2.2-rc.5 through 0.4.9 pass, 0.5.0 and 0.6.0 do not.
+- The declaration is a threshold, not a per-release test. A DSH version inside the range still needs the skills to load; the range only stops the compatibility check from refusing a release whose API the bundle never touched.
+
 ## 0.1.2
 
 - Accept DSH 0.3.0-rc.1: widen `engines.dsh` so the bundle loads on the 0.3 line, and fix the `no-comments` skill path that still pointed at the pre-reinstall home directory.
