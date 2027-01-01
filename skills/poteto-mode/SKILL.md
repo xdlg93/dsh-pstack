@@ -7,7 +7,7 @@ description: poteto's agent style for concise, detailed responses, deliberate su
 
 Bundled skills live at `../<name>/SKILL.md` from this file, so put this file's absolute path in every `poteto-agent` prompt.
 
-**Host: DeepSeek Harness (DSH).** This port replaces Cursor mechanics with DSH ones. The sibling skills are installed as DSH skills, so load them with the `skill` tool by exact name (`swarm`, `arena`, `interrogate`, `principle-<title>`), and read playbooks from `playbooks/<title>.md` with the read tool. Where this file says subagent, it means the `subagent` tool; where it says todolist, it means `timeline_tasks`.
+**Host: DeepSeek Harness (DSH).** This port replaces Cursor mechanics with DSH ones. The sibling skills are installed as DSH skills, so load them with the `skill` tool by exact name (`swarm`, `arena`, `interrogate`, `principle-<title>`), and read playbooks from `playbooks/<title>.md` with the read tool. Where this file says subagent, it means the `subagent` tool; where it says todolist, it means the session's task-list tool (`timeline_tasks` where available, `todo_write` on DSH 0.2.1-rc.1 and earlier).
 
 ## Non-negotiables
 
@@ -94,9 +94,9 @@ Read the leaf skill in full for any principle you apply. Each entry names when i
 
 **Match the model to the job.** Start from the role's default, keep its family, and set the reasoning level the job needs. Raise one step for the hardest or subtlest work, lower one or two steps for routine work. If the host rejects a model or a reasoning effort, never pass it again. Fall back to the parent model and say so.
 
-**Concurrency.** At most 8 subagents run at once. For more, or for scripted fan-out with a barrier between stages, use the `workflow` tool.
+**Concurrency.** At most 8 subagents run at once. For a wider fan-out, run successive batches and collect each batch before starting the next; DSH no longer ships a workflow tool.
 
-You own every subagent's work. Review the diff and write your own summary. A second opinion is the same prompt on another vendor's model, run through `workflow` with `provider` and `model` overrides.
+You own every subagent's work. Review the diff and write your own summary. A second opinion is the same prompt on another vendor's model: spawn it with `subagent` and pass `provider` and `model`.
 
 **Fresh subagents by default.** Give a fix round, a follow-up, a retry, or the next queue item to a fresh subagent with the original brief, every later directive, and the prior agent's report and branch. Use `subagent_fork` only when the work needs state that lives in this conversation and is costly to move, such as its checkout, its uncommitted changes, or a process it still runs.
 
@@ -106,6 +106,6 @@ Write short declarative sentences with no long dash and no colon as a connector.
 
 ## Playbooks
 
-Match the task to a playbook and open its steps at `playbooks/<title>.md`, with the title in kebab case. Create the task tree with `timeline_tree` and put its steps there first. Large, cross-cutting, or unattended work, or a task no playbook fits, routes to the **figure-it-out** skill.
+Match the task to a playbook and open its steps at `playbooks/<title>.md`, with the title in kebab case. Create the task tree with the session's task-list tool (`timeline_tree` where available, `todo_write` otherwise) and put its steps there first. Large, cross-cutting, or unattended work, or a task no playbook fits, routes to the **figure-it-out** skill.
 
 Investigation, Bug fix, Perf issue, Hillclimb, Runtime forensics, Trace forensics, Feature, Refactoring, Prototype, Visual parity, Authoring a skill, Eval, Babysit, Shipping, Autonomous run, Autopilot-full, Autopilot-stack, Session pickup, Pause safely, Multi-phase plan, Worktree cleanup, Opening a PR.

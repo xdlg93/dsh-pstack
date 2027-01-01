@@ -5,7 +5,7 @@ description: Configure which models pstack uses per role and at what reasoning b
 
 # Setup pstack
 
-DSH has no always-applied rule file and no per-role model configuration. Model choice happens on the call: `subagent`, `subagent_fork`, and `workflow` take `provider`, `model`, and `reasoning_effort`, and omitting all three inherits the parent session's model. So this skill settles a role-to-model table with the user, and later runs apply it by naming a model on the calls whose role the table names.
+DSH has no always-applied rule file and no per-role model configuration. Model choice happens on the call: `subagent` and `subagent_fork` take `provider`, `model`, and `reasoning_effort`, and omitting all three inherits the parent session's model. So this skill settles a role-to-model table with the user, and later runs apply it by naming a model on the calls whose role the table names.
 
 ## Steps
 
@@ -35,7 +35,7 @@ Every model named in the table must be in the detected set and at the top effort
 
 ### 5. Record the table
 
-There is no file to write, and nothing applies the table automatically. Post it in the reply, and when the run has a task tree, put it there with `timeline_tasks` so later calls in this session can read it back. Say plainly that a new session starts from the skill defaults again, and that re-running this skill is how the user changes the table. Shape:
+There is no file to write, and nothing applies the table automatically. Post it in the reply, and when the run has a task tree, put it there with the session's task-list tool (`timeline_tasks` where available, `todo_write` otherwise) so later calls in this session can read it back. Say plainly that a new session starts from the skill defaults again, and that re-running this skill is how the user changes the table. Shape:
 
 ```
 # pstack model configuration. One line per role. Delete a line to fall back to the skill default.

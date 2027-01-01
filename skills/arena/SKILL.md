@@ -6,7 +6,7 @@ user-invocable: false
 
 # Arena
 
-Create the task tree with `timeline_tree` and put one `timeline_tasks` entry per phase (Frame, Fan out, Cross-judge, Pick, Graft, Verify) before launching anything.
+Create the task tree with the session's task-list tool (`timeline_tree` where available, `todo_write` otherwise) and put one entry per phase (Frame, Fan out, Cross-judge, Pick, Graft, Verify) before launching anything.
 
 ## Phase A: Frame
 
@@ -19,7 +19,7 @@ Every candidate gets the same prompt, so the prompt is the contract.
 
 ## Phase B: Fan out
 
-Spawn all N subagents in one message with the `subagent` tool, each with the task, the path to the shared grounding, its own output path, and instructions to produce the artifact and a short rationale naming the alternatives it considered and what it rejected. At most 8 subagents run at once. For more, or for a barrier between phases, use the `workflow` tool.
+Spawn all N subagents in one message with the `subagent` tool, each with the task, the path to the shared grounding, its own output path, and instructions to produce the artifact and a short rationale naming the alternatives it considered and what it rejected. At most 8 subagents run at once; for a wider fan-out, run successive batches and collect each batch before starting the next.
 
 If a candidate produces no output, proceed with N-1 and note the dropout.
 

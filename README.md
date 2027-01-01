@@ -36,9 +36,9 @@ Only host mechanics; the wording, structure, and examples stay as published.
 
 | Cursor | DSH |
 | --- | --- |
-| `Task` / `subagent_type` / `run_in_background` | the `subagent` tool (`subagent_fork` when context must carry over), 8 at a time, `workflow` beyond that |
+| `Task` / `subagent_type` / `run_in_background` | the `subagent` tool (`subagent_fork` when context must carry over), 8 at a time; a wider fan-out runs as successive batches |
 | `~/.cursor/rules/pstack-models.mdc`, model slugs | omit `provider`/`model`/`reasoning_effort` to inherit the parent model; pass them on the call when a role needs one |
-| `todolist` | `timeline_tree` / `timeline_tasks` |
+| `todolist` | the session's task-list tool: `timeline_tree` / `timeline_tasks` where available, `todo_write` on DSH 0.2.1-rc.1 and earlier |
 | `AskUserQuestion` | `ask_user_question` |
 | `~/.cursor/projects/<slug>/agent-transcripts/` | `~/.dsh/sessions/<slug>/session-<id>/session.v4.jsonl.zstd` |
 | Bugbot, Automations, cloud agents, `/loop`, `/deslop`, `control-ui`, `control-cli`, `/visualize` | marked as Cursor-only in place, with the DSH equivalent named |

@@ -10,7 +10,7 @@ When the task matches no playbook, design one. The deliverable before any code i
 
 ## Start
 
-Create the task tree with `timeline_tree`; its first task is to read the Principles section of the **poteto-mode** skill. Then add the phases below as `timeline_tasks`.
+Create the task tree with the session's task-list tool (`timeline_tree` where available, `todo_write` otherwise); its first task is to read the Principles section of the **poteto-mode** skill. Then add the phases below as tasks.
 
 ## Phase A: Frame
 
@@ -31,7 +31,7 @@ Decompose into atomic, independently-landable units. Sequence riskiest-unknown-f
 - Decide what fans out. Parallelize only across seams, and give each worker its own worktree or branch (the **separate-before-serializing-shared-state** principle skill). Don't over-fan. Pick each subagent's reasoning level for the job, per the Subagents section of the **poteto-mode** skill.
 - Write the designed phase list down. That list is what the human reviews.
 
-Then execute the design. Add its steps to the task tree as concrete `timeline_tasks` between the Phase C and Phase D entries. Run each under the Phase C loop discipline, and weave the Phase D log through them, a row as each step lands, rather than saving the whole trail for the end.
+Then execute the design. Add its steps to the task tree as concrete tasks between the Phase C and Phase D entries. Run each under the Phase C loop discipline, and weave the Phase D log through them, a row as each step lands, rather than saving the whole trail for the end.
 
 ## Phase C: Run the loop
 

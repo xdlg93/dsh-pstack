@@ -2,14 +2,14 @@
   "format": 1,
   "title": {
     "en": "pstack for DSH",
-    "zh": "pstack（DSH 移植）"
+    "zh": "pstack"
   },
   "plugins": [
     {
       "name": "dsh-pstack",
       "title": {
         "en": "pstack for DSH",
-        "zh": "pstack（DSH 移植）"
+        "zh": "pstack"
       },
       "description": {
         "en": "Lauren Tan's pstack ported to DeepSeek Harness: 59 rigorous engineering skills, 22 playbooks, and 24 principles, with /poteto-mode routing, /swarm fan-out, /arena bakeoffs, and /interrogate adversarial review.",

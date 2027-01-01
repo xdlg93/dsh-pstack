@@ -25,9 +25,9 @@ dsh plugin install dsh-pstack
 
 | Cursor | DSH |
 | --- | --- |
-| `Task` / `subagent_type` / `run_in_background` | `subagent` 工具（需继承对话用 `subagent_fork`），并发 8，更多用 `workflow` |
+| `Task` / `subagent_type` / `run_in_background` | `subagent` 工具（需继承对话用 `subagent_fork`），并发 8，更多时分批运行 |
 | `~/.cursor/rules/pstack-models.mdc`、模型 slug | 省略 `provider`/`model`/`reasoning_effort` 即继承父模型；需要时在该次调用上显式传 |
-| `todolist` | `timeline_tree` / `timeline_tasks` |
+| `todolist` | 会话的任务清单工具：有 `timeline_tree` / `timeline_tasks` 时用它们，DSH 0.2.1-rc.1 及更早用 `todo_write` |
 | `AskUserQuestion` | `ask_user_question` |
 | `~/.cursor/projects/<slug>/agent-transcripts/` | `~/.dsh/sessions/<slug>/session-<id>/session.v4.jsonl.zstd` |
 | Bugbot、Automations、cloud agents、`/loop`、`/deslop`、`control-ui`、`control-cli`、`/visualize` | 原地标注“Cursor 专有”，并给出 DSH 替代 |
